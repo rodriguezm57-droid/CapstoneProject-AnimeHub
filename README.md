@@ -24,7 +24,7 @@ AnimeHub is a web application that allows users to explore anime, create account
 
  **Database Records**
 
-![MariaDB Records](database.png)
+![MariaDB Records]
 
 <img width="1578" height="645" alt="Screenshot 2026-12-02 142324" src="https://github.com/user-attachments/assets/e5b23385-6feb-46d1-af35-8ab65c7bd5f0" />
 
